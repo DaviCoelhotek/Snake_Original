@@ -56,3 +56,4 @@ formulario.addEventListener("submit", function(evento) {
         window.location.href = "Snacke.html"; 
     }, 800);
 });
+
